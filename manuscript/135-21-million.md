@@ -1,10 +1,10 @@
 ## 21 Million Bitcoin
 Bitcoin are created, as described in the previous pages, when a mining computer solves a computational task and is the first to successfully attach the newly minted block to the chain.
 
-Miners currently receive a premium of 6.25 bitcoin for this work. This reward is the incentive for miners to behave positively towards the Bitcoin network and to prevent them from associating with others and attacking the network.
+Miners currently receive a premium of 3.125 bitcoin for this work. This reward is the incentive for miners to behave positively towards the Bitcoin network and to prevent them from associating with others and attacking the network.
 
 ### Halving
-The Bitcoin rules stipulate that the reward for the miners will be halved every 210,000 blocks, roughly every four years. At the beginning this reward was 50 bitcoin. Since May 2020 it is 6.25 bitcoin. In 2024 this reward will be halved into 3.125 bitcoin per block. This event is commonly called the Halving.
+The Bitcoin rules stipulate that the reward for the miners will be halved every 210,000 blocks, roughly every four years. At the beginning this reward was 50 bitcoin. Since May 2020 it was 6.25 bitcoin. In April 2024, this reward was halved into 3.125 bitcoin per block at block 840,000. This event is commonly called the Halving. The next halving is expected to occur at block 1,050,000, estimated around April 2028, which will reduce the reward to 1.5625 bitcoin per block.
 
 Satoshi Nakamoto coded these halvings into the Bitcoin Core software. The output quantity decreases over time, resulting in a flattening supply curve.  
 
